@@ -1,0 +1,73 @@
+/* ── Reset base ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Documento ── */
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: var(--font-size-md);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ── Tipografía ── */
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+p {
+  line-height: 1.7;
+}
+
+/* ── Links ── */
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-accent-hover);
+  text-decoration: underline;
+}
+
+/* ── Imágenes ── */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ── Listas ── */
+ul, ol {
+  list-style: none;
+}
+
+/* ── Botones ── */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-main);
+  font-size: var(--font-size-md);
+}
+
+/* ── Inputs ── */
+input, textarea {
+  font-family: var(--font-main);
+  font-size: var(--font-size-md);
+  outline: none;
+  border: none;
+}
+
+/* ── Fuente de Google ── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');

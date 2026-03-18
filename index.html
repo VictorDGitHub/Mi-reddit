@@ -1,11 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Reddit</title>
+
+  <!-- Estilos base — el orden importa -->
+  <link rel="stylesheet" href="/src/styles/reset.css" />
+  <link rel="stylesheet" href="/src/styles/variables.css" />
+  <link rel="stylesheet" href="/src/styles/global.css" />
+
+  <!-- Favicon provisional -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" />
 </head>
 <body>
-    
+
+  <!-- Navbar: se cargará dinámicamente aquí -->
+  <div id="navbar"></div>
+
+  <!-- Aquí el router inyecta cada página -->
+  <main id="app"></main>
+
+  <!-- Arrancar la aplicación -->
+  <script type="module">
+    import { initRouter } from '/src/utils/router.js'
+    initRouter()
+  </script>
+
 </body>
 </html>
+```
